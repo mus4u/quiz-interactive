@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<video autoplay muted loop id="bg-video">
+    <source src="animation quiz.mp4" type="video/mp4">
+</video>
+<div class="container">
+
+    <h1>Quiz HTML CSS</h1>
+
+    <!-- QUESTION 1 -->
+    <div class="question">
+        <h3>1. What is the capital of Canada?</h3>
+
+        <div>
+            <input type="radio" name="q1" id="q1a">
+            <label for="q1a">Toronto</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q1" id="q1b">
+            <label for="q1b">Ottawa</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q1" id="q1c">
+            <label for="q1c">Vancouver</label>
+        </div>
+    </div>
+
+    <!-- QUESTION 2 -->
+    <div class="question">
+        <h3>2. Which CSS property changes text color?</h3>
+
+        <div>
+            <input type="radio" name="q2" id="q2a">
+            <label for="q2a">font-style</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q2" id="q2b">
+            <label for="q2b">color</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q2" id="q2c">
+            <label for="q2c">background-color</label>
+        </div>
+    </div>
+
+    <!-- QUESTION 3 -->
+    <div class="question">
+        <h3>3. Which tag is used for a link?</h3>
+
+        <div>
+            <input type="radio" name="q3" id="q3a">
+            <label for="q3a">&lt;link&gt;</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q3" id="q3b">
+            <label for="q3b">&lt;a&gt;</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q3" id="q3c">
+            <label for="q3c">&lt;href&gt;</label>
+        </div>
+    </div>
+
+    <!-- QUESTION 4 -->
+    <div class="question">
+        <h3>4. JavaScript is used for?</h3>
+
+        <div>
+            <input type="radio" name="q4" id="q4a">
+            <label for="q4a">Styling</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q4" id="q4b">
+            <label for="q4b">Structure</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q4" id="q4c">
+            <label for="q4c">Interactivity</label>
+        </div>
+    </div>
+
+    <!-- QUESTION 5 -->
+    <div class="question">
+        <h3>5. How many continents are there?</h3>
+
+        <div>
+            <input type="radio" name="q5" id="q5a">
+            <label for="q5a">&lt;6&gt;</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q5" id="q5b">
+            <label for="q5b">&lt;5&gt;</label>
+        </div>
+
+        <div>
+            <input type="radio" name="q5" id="q5c">
+            <label for="q5c">&lt;7&gt;</label>
+        </div>
+    </div>
+
+    <button>Valider</button>
+
+    <p>Score: <span>0</span></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
